@@ -1,0 +1,573 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(180deg, #020617 0%, #0f172a 100%);
+    color:white;
+}
+
+/* HEADER */
+
+header{
+    background:rgba(2, 6, 23, 0.95);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 40px;
+    border-bottom:2px solid #38bdf8;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    backdrop-filter:blur(8px);
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#38bdf8;
+    letter-spacing:0.5px;
+}
+
+nav{
+    display:flex;
+    flex-wrap:wrap;
+    gap:8px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 8px;
+    transition:0.3s;
+    font-weight:600;
+    padding:8px 10px;
+    border-radius:6px;
+}
+
+nav a:hover{
+    color:#38bdf8;
+    background:rgba(56, 189, 248, 0.12);
+}
+
+/* SEÇÕES */
+
+section{
+    padding:50px 40px;
+    max-width:1200px;
+    margin:auto;
+}
+
+h1, h2{
+    text-align:center;
+}
+
+h2{
+    margin-bottom:30px;
+    color:#38bdf8;
+    font-size:34px;
+}
+
+/* BANNER PADRÃO */
+
+.banner{
+    min-height:320px;
+    background:
+            linear-gradient(rgba(2, 6, 23, 0.55), rgba(2, 6, 23, 0.75)),
+            url("../img/banner.png.png") center/cover no-repeat;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    border-radius:0 0 18px 18px;
+}
+
+.banner h1{
+    font-size:46px;
+    margin-bottom:18px;
+    text-shadow:0 0 12px rgba(0,0,0,0.5);
+}
+
+.banner p{
+    max-width:700px;
+    font-size:18px;
+    color:#e2e8f0;
+    margin-bottom:20px;
+    line-height:1.6;
+}
+
+.banner button{
+    padding:12px 28px;
+    background:#38bdf8;
+    color:#03111f;
+    border:none;
+    font-weight:bold;
+    cursor:pointer;
+    border-radius:8px;
+    transition:0.3s;
+    box-shadow:0 0 15px rgba(56, 189, 248, 0.35);
+}
+
+.banner button:hover{
+    transform:translateY(-3px);
+    background:#0ea5e9;
+}
+
+/* BANNER STAR WARS */
+
+.banner-starwars{
+    min-height:430px;
+    background:
+            linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.88)),
+            url("../img/bannerstar.png") center/cover no-repeat;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    border-radius:0 0 18px 18px;
+}
+
+.overlay{
+    max-width:760px;
+    padding:30px;
+}
+
+.banner-starwars h1{
+    font-size:54px;
+    color:#facc15;
+    margin-bottom:15px;
+    text-shadow:0 0 14px rgba(250, 204, 21, 0.45);
+}
+
+.banner-starwars p{
+    font-size:18px;
+    color:#e5e7eb;
+    margin-bottom:22px;
+    line-height:1.7;
+}
+
+.banner-starwars button{
+    background:#facc15;
+    color:#000;
+    border:none;
+    padding:12px 25px;
+    border-radius:8px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.banner-starwars button:hover{
+    background:#eab308;
+    transform:translateY(-3px);
+}
+
+/* TEXTOS DE INTRO */
+
+.intro-colecao,
+.sobre-loja{
+    text-align:center;
+}
+
+.intro-colecao h1{
+    font-size:40px;
+    margin-bottom:18px;
+    color:#38bdf8;
+}
+
+.intro-colecao p,
+.sobre-loja p{
+    max-width:850px;
+    margin:auto;
+    line-height:1.8;
+    color:#cbd5e1;
+    font-size:17px;
+}
+
+/* CARDS GERAIS */
+
+.cards,
+.produtos{
+    display:grid;
+    grid-template-columns:repeat(3, 280px);
+    justify-content:center;
+    gap:30px;
+    padding:40px;
+}
+
+.card{
+    width:280px;
+}
+
+.card{
+    background:linear-gradient(180deg, #1e293b 0%, #172033 100%);
+    padding:20px;
+    border-radius:16px;
+    text-align:center;
+    box-shadow:0 8px 24px rgba(0,0,0,0.35);
+    transition:0.3s;
+    border:1px solid rgba(255,255,255,0.05);
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 12px 28px rgba(0,0,0,0.45);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:contain;
+    background:white;
+    border-radius:12px;
+    padding:12px;
+    margin-bottom:15px;
+}
+
+.card h3{
+    font-size:28px;
+    margin-bottom:10px;
+}
+
+.descricao{
+    font-size:15px;
+    color:#cbd5e1;
+    margin:10px 0 14px;
+    line-height:1.6;
+}
+
+.preco{
+    font-size:24px;
+    font-weight:bold;
+    margin:10px 0 18px;
+    color:#f8fafc;
+}
+
+.card button{
+    background:linear-gradient(90deg, #ff4d4d, #ff2d2d);
+    color:white;
+    border:none;
+    padding:12px;
+    width:100%;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+    font-size:15px;
+}
+
+.card button:hover{
+    transform:scale(1.03);
+    background:linear-gradient(90deg, #ff2d2d, #e60000);
+}
+
+/* NOVIDADES */
+
+.news{
+    display:grid;
+    grid-template-columns:repeat(auto-fit, minmax(320px, 1fr));
+    gap:30px;
+    margin-top:30px;
+}
+
+.news-item{
+    background:linear-gradient(180deg, #1e293b 0%, #182436 100%);
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 8px 24px rgba(0,0,0,0.30);
+    transition:0.3s;
+    border:1px solid rgba(255,255,255,0.05);
+}
+
+.news-item:hover{
+    transform:translateY(-6px);
+}
+
+.news-item img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+    display:block;
+}
+
+.news-content{
+    padding:22px;
+}
+
+.news-content .data{
+    font-size:13px;
+    color:#94a3b8;
+    margin-bottom:10px;
+    display:block;
+}
+
+.news-content h3{
+    font-size:24px;
+    margin-bottom:12px;
+    color:white;
+}
+
+.news-content p{
+    font-size:16px;
+    line-height:1.7;
+    color:#d1d5db;
+    margin-bottom:14px;
+    text-align:left;
+}
+
+.news-content button{
+    background:#38bdf8;
+    color:#03111f;
+    border:none;
+    padding:10px 18px;
+    border-radius:8px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.news-content button:hover{
+    background:#0ea5e9;
+    transform:translateY(-2px);
+}
+
+/* FORMULÁRIOS */
+
+.form-container{
+    padding:40px;
+    max-width:450px;
+    margin:auto;
+    text-align:center;
+    background:#1e293b;
+    border-radius:16px;
+    box-shadow:0 8px 24px rgba(0,0,0,0.35);
+}
+
+.form-container input,
+.form-container textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    border-radius:8px;
+    outline:none;
+    background:#e2e8f0;
+}
+
+.form-container textarea{
+    resize:none;
+    min-height:120px;
+}
+
+.form-container button{
+    padding:12px;
+    width:100%;
+    background:#38bdf8;
+    color:#03111f;
+    border:none;
+    font-weight:bold;
+    cursor:pointer;
+    border-radius:8px;
+    transition:0.3s;
+}
+
+.form-container button:hover{
+    background:#0ea5e9;
+}
+
+/* FOOTER */
+
+.footer{
+    background:#020617;
+    color:#ccc;
+    margin-top:50px;
+    padding-top:30px;
+    border-top:1px solid rgba(255,255,255,0.08);
+}
+
+.footer-news{
+    text-align:center;
+    padding:20px;
+    border-bottom:1px solid #1e293b;
+}
+
+.newsletter{
+    margin-top:12px;
+}
+
+.newsletter input{
+    padding:10px;
+    width:250px;
+    border:none;
+    border-radius:6px;
+    margin-right:8px;
+}
+
+.newsletter button{
+    padding:10px 20px;
+    background:#38bdf8;
+    color:#03111f;
+    border:none;
+    font-weight:bold;
+    cursor:pointer;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.newsletter button:hover{
+    background:#0ea5e9;
+}
+
+.footer-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:20px;
+    padding:30px;
+}
+
+.footer-col h4{
+    margin-bottom:10px;
+    color:#38bdf8;
+}
+
+.footer-col p{
+    font-size:14px;
+    margin:6px 0;
+    color:#cbd5e1;
+}
+
+.footer-col img{
+    width:120px;
+    margin-top:10px;
+}
+
+.copy{
+    text-align:center;
+    padding:15px;
+    border-top:1px solid #1e293b;
+    font-size:14px;
+    color:#94a3b8;
+}
+
+/* BOTÃO VOLTAR TOPO */
+
+#btnTopo{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#38bdf8;
+    color:#000;
+    border:none;
+    padding:12px 16px;
+    font-size:18px;
+    border-radius:50%;
+    cursor:pointer;
+    display:none;
+    z-index:999;
+    box-shadow:0 0 14px rgba(56, 189, 248, 0.6);
+    transition:0.3s;
+}
+
+#btnTopo:hover{
+    transform:scale(1.1);
+    background:#0ea5e9;
+}
+
+/* RESPONSIVO */
+
+@media (max-width: 950px){
+    header{
+        flex-direction:column;
+        gap:12px;
+        padding:18px 20px;
+    }
+
+    nav{
+        justify-content:center;
+    }
+
+    .cards,
+    .produtos{
+        grid-template-columns:repeat(2, 1fr);
+    }
+
+    .banner h1,
+    .banner-starwars h1{
+        font-size:38px;
+    }
+}
+
+@media (max-width: 700px){
+    section{
+        padding:35px 20px;
+    }
+
+    .cards,
+    .produtos,
+    .news{
+        grid-template-columns:1fr;
+    }
+
+    .banner,
+    .banner-starwars{
+        min-height:300px;
+        padding:20px;
+    }
+
+    .banner h1,
+    .banner-starwars h1{
+        font-size:30px;
+    }
+
+    .banner p,
+    .banner-starwars p{
+        font-size:16px;
+    }
+
+    .card img{
+        height:200px;
+    }
+
+    .newsletter input{
+        width:100%;
+        margin:0 0 10px 0;
+    }
+
+    .newsletter button{
+        width:100%;
+    }
+}
+.banner-conteudo{
+    max-width:700px;
+    text-align:center;
+    padding:20px;
+}
+
+.tag-home{
+    display:inline-block;
+    background:rgba(56, 189, 248, 0.15);
+    color:#38bdf8;
+    padding:8px 14px;
+    border-radius:20px;
+    margin-bottom:16px;
+    font-size:14px;
+    font-weight:bold;
+}
+
+.old{
+    text-decoration:line-through;
+    color:#ef4444;
+    margin-right:8px;
+    font-weight:bold;
+}
